@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Human Protein Atlas: Locating proteins in cells from four-channel microscope images"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 Where in a cell does a protein live: the nucleus, the mitochondria, the cell membrane? Each image in the Kaggle Human Protein Atlas challenge is a microscope shot of cells with four stains, and the task is to name every one of 28 locations where the protein of interest appears. One image can have several right answers, so it is a multi-label problem.
 
 ### The images
@@ -38,6 +40,10 @@ jupyter notebook V_1.0.ipynb
 ```
 
 Download the data from the Kaggle competition page first. The notebook switches between VGG16, ResNet, Inception, Xception and DenseNet with one setting.
+
+### Credits
+
+Written for the 2018 Kaggle competition [Human Protein Atlas Image Classification](https://www.kaggle.com/c/human-protein-atlas-image-classification). The images are from the [Human Protein Atlas](https://www.proteinatlas.org/). Parts of the exploration follow notebooks that other participants shared there.
 
 ---
 
